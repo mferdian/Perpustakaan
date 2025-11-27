@@ -14,6 +14,7 @@ class Buku extends Model
         'judul_buku',
         'tgl_terbit',
         'nama_pengarang',
+        'status_buku',
         'nama_penerbit',
     ];
 
